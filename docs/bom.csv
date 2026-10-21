@@ -1,26 +1,22 @@
-order,line,part,qty,listing_url,option,price_cad,deal,price_if_no_deal_cad
-1,1,Milk-V Duo 256M (SG2002),1,https://www.aliexpress.com/item/1005008631341756.html,Duo 256M / Unsoldered header,21.79,no,
-1,2,Milk-V CAM-GC2083 camera,1,https://www.aliexpress.com/item/1005006067887259.html,(single option),21.99,no,
-1,3,FFC cable 16-pin 0.5mm A-type 200mm (10 pcs),1,https://www.aliexpress.com/item/1005002409484538.html,16P A type 200mm,2.71,no,
-1,4,ESP32-C3 SuperMini,1,https://www.aliexpress.com/item/1005012631245655.html,ESP32-C3 welded / 1pcs,4.40,no,
-1,5,STorM32 BGC v1.31 clone,1,https://www.aliexpress.com/item/1005007377542537.html,(single option),34.99,no,
-1,6,2204 260KV gimbal motor (pair),1,https://www.aliexpress.com/item/32929665214.html,2PCS 2204 260KV,18.68,no,
-1,7,2204 260KV gimbal motor (single),1,https://www.aliexpress.com/item/32929665214.html,1PCS 2204 260KV,10.08,no,
-1,8,VariCore HG2 18650 3000mAh (pair),1,https://www.aliexpress.com/item/32821524948.html,2PCS Battery,7.40,no,
-1,9,2S USB-C charger board,1,https://www.aliexpress.com/item/1005004846748321.html,2S Type-c 1PCS,2.06,no,
-1,10,2S BMS 10A,1,https://www.aliexpress.com/item/1005012416439822.html,2S BMS 10A 8.4V 1 pcs,1.71,yes,3.99
-1,11,2x18650 holder,1,https://www.aliexpress.com/item/4000859859685.html,2X18650,1.44,no,
-1,12,Mini560 5V buck (5 pcs),1,https://www.aliexpress.com/item/1005006721626109.html,output 5V,1.71,yes,5.49
-1,13,KCD11 rocker switch (5 pcs),1,https://www.aliexpress.com/item/1005009143297950.html,KCD11 10X15mm 5PCS,1.71,yes,3.69
-1,14,Heat-set inserts M3 OD5 L4 (20 pcs),1,https://www.aliexpress.com/item/1005010503399939.html,M3xod5 (20pcs) 4mm,1.70,no,
-1,15,M3 countersunk screw kit (480 pcs),1,https://www.aliexpress.com/item/1005007021342718.html,M3 480pcs,1.71,yes,8.19
-1,16,M2 countersunk screw kit (660 pcs),1,https://www.aliexpress.com/item/1005007021342718.html,M2 660pcs,1.71,yes,8.19
-1,17,Silicone wire 30AWG 5m,3,https://www.aliexpress.com/item/1005001590476043.html,<colour> 5m 30 AWG,4.92,no,
-1,18,Silicone wire 22AWG 1m,2,https://www.aliexpress.com/item/1005001590476043.html,<colour> 1m 22 AWG,1.88,no,
-1,19,6x6 tactile switch kit (100 pcs),1,https://www.aliexpress.com/item/1005008263223549.html,100pcs,3.05,no,
-1,20,Dupont jumpers F-F (40 pcs),1,https://www.aliexpress.com/item/1005011947332215.html,F-F,1.06,no,
-1,21,1/4-20 hex nut,1,local hardware store,,0.50,no,
-2,22,ES3C28P ESP32-S3 2.8in capacitive touch,1,https://www.aliexpress.com/item/1005010254147612.html,ES3C28P touch,19.99,no,
-2,23,1S LiPo 1000mAh 102535 JST1.25,1,https://www.aliexpress.com/item/1005006896379716.html,102535 1.25 2Pin,7.41,no,
-2,24,Magnetic pogo connector 4-pin pair,1,https://www.aliexpress.com/item/1005011994533247.html,C-C2-05 4P Bent 1 Set,2.92,no,
-2,25,Magnets 6x3mm N35 (20 pcs),1,https://www.aliexpress.com/item/1005012438008759.html,20pcs,2.75,no,
+line,part,qty,listing_url,option,price_cad,shipping_cad,channel,deal,notes
+1,Milk-V Duo 256M soldered header,1,https://www.aliexpress.com/item/1005008631341756.html,Duo 256M / Soldered header,26.38,8.76,regular,no,in cart; unsoldered sold out
+2,Milk-V CAM-GC2083 camera,1,https://www.aliexpress.com/item/1005006067887259.html,(single),21.99,0.00,regular,no,
+3,2204 260KV gimbal motor (pair),1,https://www.aliexpress.com/item/32929665214.html,2PCS 2204 260KV,18.68,8.49,regular,no,Sky RC
+4,2204 260KV gimbal motor (single),1,https://www.aliexpress.com/item/32929665214.html,1PCS 2204 260KV,10.08,,regular,no,Sky RC; shipping should combine with line 3
+5,VariCore HG2 18650 (pair),1,https://www.aliexpress.com/item/32821524948.html,2PCS Battery,7.39,10.95,regular,no,
+6,STorM32 BGC v1.32,1,https://www.aliexpress.com/item/1005006256691604.html,(single),34.68,0.00,choice,yes,fallback Sky RC 1005007377542537 at 34.79 + shipping
+7,ESP32-C3 SuperMini,1,https://www.aliexpress.com/item/1005007479144456.html,ESP32 C3 Supermini,1.71,,choice,yes,
+8,2S USB-C charger board,1,https://www.aliexpress.com/item/1005012409498407.html,2S black / 1 pcs,1.71,,choice,yes,
+9,2S BMS 10A HX-2S-JH20,1,https://www.aliexpress.com/item/1005006150203018.html,HX-2S-JH20 1PCS,1.71,,choice,yes,
+10,2x18650 series holder with switch,1,https://www.aliexpress.com/item/1005010758800049.html,XH2.54,1.71,,choice,yes,
+11,Mini560 5V buck,1,https://www.aliexpress.com/item/1005012462207466.html,MINI560 5V / 1PCS,1.71,,choice,yes,
+12,KCD11 rocker switch (5 pcs),1,https://www.aliexpress.com/item/1005009143297950.html,KCD11 10X15mm 5PCS,1.71,,choice,yes,
+13,Heat-set inserts M3 L4 OD5 (100 pcs),1,https://www.aliexpress.com/item/1005006838108683.html,M3xL4xOD5 / 100PCS,1.71,,choice,yes,
+14,Button-head screws M2 (482 pcs),1,https://www.aliexpress.com/item/1005007278965396.html,M2 x 482pcs,1.71,,choice,yes,
+15,Button-head screws M3 (392 pcs),1,https://www.aliexpress.com/item/1005007278965396.html,M3 x 392pcs,6.60,,choice,no,
+16,Silicone wire 30AWG red 5m,1,https://www.aliexpress.com/item/1005012014167299.html,Red / 5 meters / 30AWG,1.42,,choice,yes,
+17,Silicone wire 30AWG black 5m,1,https://www.aliexpress.com/item/1005012014167299.html,Black / 5 meters / 30AWG,1.42,,choice,yes,deal may apply to only one of lines 16-17
+18,Silicone wire 22AWG red/black 1m,1,https://www.aliexpress.com/item/1005008409314314.html,2Pin Black-Red / 1M / 22AWG,1.71,,choice,yes,
+19,6x6 tactile switches (20 pcs),1,https://www.aliexpress.com/item/1005007093840619.html,6x6x5mm / 20Pcs,1.71,,choice,yes,
+20,Dupont jumpers F-F,1,https://www.aliexpress.com/item/1005009071621102.html,F-F 10cm,1.71,,choice,yes,option name not captured; price approximate
+21,1/4-20 hex nut,1,local hardware store,,0.50,,local,no,

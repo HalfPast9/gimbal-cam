@@ -4,7 +4,7 @@ A DIY 3-axis tracking gimbal camera, in the style of a DJI OM, built from roughl
 
 - **Camera + brain:** a Milk-V Duo 256M (SG2002) with Milk-V's GC2083 camera. It records 1080p H.264 to the SD card and runs a person detector on its built-in AI accelerator for subject tracking.
 - **Stabilization:** a STorM32 BGC clone driving three 2204 gimbal motors.
-- **Remote/viewfinder:** a 3.5" ESP32-S3 touch screen showing a live preview. It works docked on the handle or detached over Wi-Fi.
+- **Remote/viewfinder:** your phone's browser, served by the camera over its own Wi-Fi. An on-camera screen may come later.
 
 - **Studio:** laptop companion software that turns raw takes into finished footage: grading, denoise, lens correction and auto-reframe.
 

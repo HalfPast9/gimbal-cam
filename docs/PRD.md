@@ -47,7 +47,7 @@ are fixed and must be respected.
 | Motors | 3× 2204 260KV gimbal motors. Axis order handle→camera: yaw, roll, pitch. Yaw limited to ~±170° (no slip ring). |
 | Wires crossing joints | 5V/GND to the camera plate, UART TX/RX (Duo↔STorM32), IMU I2C. Keep this list short. |
 | Power | 2× 18650 in series (2S) in the grip, USB-C 2S charger board, 2S protection board, rocker switch. STorM32 on 2S; Mini560 buck to 5 V for the camera plate. |
-| Screen module | ES3C28P: ESP32-S3 N16R8, 2.8" 240×320 IPS (ILI9341, SPI), FT6336G capacitive touch, TP4054 LiPo charger, battery voltage on IO9, own 1S 1000 mAh LiPo. Docks to the pod via 4-pin magnetic pogo + magnets. Talks to the Duo over Wi-Fi only. Until it exists, a phone/laptop browser is the remote. |
+| UI | **Decided 2026-10-21: UI lives on the camera.** Phone/laptop browser is the remote + viewfinder (R17b). Optional later: small SPI LCD wired to the Duo on the camera plate. The detachable ES3C28P screen module (§7.6) is deferred; it was ≈ C$67 delivered across four stores. |
 | Controls | Thumb buttons on the pod (see Q3 for wiring). |
 | Base | 1/4"-20 tripod thread (printed + captive nut). |
 
@@ -138,7 +138,8 @@ JPEG encoding is done in hardware, not on the CPU.
 - R17b: Serve a small web UI (preview + overlays + buttons + tap-to-select) so a phone or laptop
   browser works as the remote before the screen module exists. Same WebSocket protocol.
 
-### 7.6 `screen-fw` — ESP32-S3 screen module (PlatformIO)
+### 7.6 `screen-fw` — ESP32-S3 screen module (PlatformIO) — DEFERRED
+Not in the current order (see §4 "UI"). Requirements kept for if it comes back.
 - R18: Join the AP, auto-reconnect, show connection state clearly.
 - R19: Decode and display the MJPEG preview (JPEGDEC) on the ILI9341 over SPI. Target ≥10 fps.
 - R20: Draw overlays: REC indicator + timer, tracking box, battery levels (module + gimbal), link status.

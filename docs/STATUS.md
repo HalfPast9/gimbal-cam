@@ -2,6 +2,42 @@
 
 Living log of where the project stands. Newest entry first. Update it at the end of every session.
 
+## 2026-10-21 — Session 2: signed-in pricing, shipping, order checklist
+
+**Phase:** ordering. **Not ordered yet.** The cart holds only the Duo 256M (soldered header).
+
+### What changed
+
+- **Signed-in pricing showed shipping was the real cost.** Each non-Choice store charges its own
+  shipping (C$2.85–10.95). The old 17-store BOM had ≈ C$117 of shipping. `BOM.md` was rebuilt around:
+  - AliExpress Choice for all small parts (they ship together);
+  - few regular stores for the rest;
+  - one single first order.
+- **New-shopper deals:** the account qualifies. Each deal listing says "Max. 1 pcs/shopper". Deal
+  sites (no official AliExpress page) say deals apply to the first order only.
+- **Current order (no screen module):** C$147.95 parts + ≥ C$28.20 shipping ≈ **C$176 before HST
+  (≈ C$199 with HST)**. That's ~C$26 over the C$150 budget. The Choice shipping line is unknown until the cart.
+- **Duo 256M:** the unsoldered option is sold out; the soldered one is C$26.38 + C$8.76 shipping.
+- **STorM32:** moved to the Choice v1.32 listing (C$34.68, free shipping). Fallback is the Sky RC listing.
+- **UI decision:** the detachable ES3C28P screen module is dropped (≈ C$67 delivered). The UI lives
+  on the camera instead: phone browser now, optional on-camera SPI LCD later. PRD §4/§7.6 updated.
+- **Laptop compute:** the user asked whether moving compute to the laptop would save money. Answer: no.
+  The Duo is the cheapest board that records good 1080p (ISP + encoder), and its TPU comes free.
+  Laptop-side live tracking would tether the gimbal to Wi-Fi range and add round-trip latency. The
+  laptop still does post-processing from telemetry (studio).
+
+### Blocker for agents
+
+- Adding to the AliExpress cart is blocked by Claude Code's auto-mode permission check
+  ("Real-World Transactions"). The user adds items by hand from `BOM.md`'s checklist.
+- Chrome's `find` tool hit a usage rate limit once; page-script reads (`javascript_tool`) still worked.
+
+### Next steps
+
+1. User adds checklist items 2–20 to the cart and reports the cart total: Choice shipping, whether
+   Sky RC combines, and whether deals hold. Then decide whether to accept the ~C$26 overrun or trim.
+2. Then the hardware-independent code from Session 1's next steps.
+
 ## 2026-10-20 — Session 1: parts selection and planning
 
 **Phase:** planning done, parts **not ordered yet**, no code written yet.
