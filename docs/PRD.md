@@ -1,8 +1,9 @@
 # PRD: DIY 3-Axis Tracking Gimbal Camera — Software
 
-Revision 3 (2026-10-20): hardware re-selected for a C$150 AliExpress budget (see `BOM.md`).
+Revision 4 (2026-10-21; rev 3 2026-10-20): hardware re-selected for a C$150 AliExpress budget (see `BOM.md`).
 The Raspberry Pi Zero 2 W + HQ Camera stack from rev 1 is replaced by a Milk-V Duo 256M + CAM-GC2083,
-with an ESP32-C3 as the camera-side Wi-Fi radio and an ES3C28P as the screen module. Goals, non-goals
+with an ESP32-C3 as the camera-side Wi-Fi radio. Since rev 4 (2026-10-21) the UI lives on the camera
+(phone browser as remote); the detachable ES3C28P screen module is deferred. Goals, non-goals
 and the gimbal/screen split are unchanged.
 
 ## 1. Overview
@@ -11,7 +12,8 @@ A handheld 3-axis gimbal camera (DJI OM-style vertical stick) built from AliExpr
 3D-printed frame. Compactness and weather-proofing are not goals; doing the same job is.
 Stabilization is handled by a STorM32 BGC clone. **This repo covers all software**: the
 camera/recording/tracking stack on the Milk-V Duo 256M, the gimbal command link to the STorM32, the
-ESP32-C3 radio, and firmware for a detachable ESP32-S3 screen module that shows a live preview and
+ESP32-C3 radio, and the browser UI served by the camera (preview + remote). A detachable ESP32-S3 screen
+module is deferred (§7.6); if built, it shows a live preview and
 acts as a remote.
 
 The mechanical frame and PID tuning are out of scope for code, but the hardware constraints below
@@ -23,9 +25,9 @@ are fixed and must be respected.
    with a flat picture profile that holds up to colour grading (§7.1).
 2. Auto-track a user-selected subject by sending pan/tilt setpoints to the STorM32 over UART.
    Use the SG2002 TPU so that people and faces are tracked by detection, not just template matching.
-3. Stream a low-res live preview to the screen module over Wi-Fi, both docked and detached.
+3. Stream a low-res live preview to a phone/laptop browser over Wi-Fi (and to the screen module, if built).
 4. Let the user start/stop recording, select/clear a tracking target, and recenter the gimbal from the
-   screen module and the handle buttons.
+   browser UI and the handle buttons.
 5. Run headless on boot, recover from crashes, and lose at most the last few seconds of a recording on
    power loss.
 
@@ -62,7 +64,7 @@ are fixed and must be respected.
  │                  control API (HTTP + WebSocket)  ◄──────────────┤
  │                  │ UART            │ SPI                         │
  │                  │                 ▼                             │
- │                  │           ESP32-C3 (esp-hosted, SoftAP) ◄─ Wi-Fi ─► ESP32-S3 screen module
+ │                  │           ESP32-C3 (esp-hosted, SoftAP) ◄─ Wi-Fi ─► phone/laptop browser
  └──────────────────┼──────────────────────────────────────────┘
                     ▼
           STorM32 BGC (pod) ──► 3 gimbal motors
