@@ -94,7 +94,8 @@ Previous picks, for reference:
 ## Why these parts
 
 - **Camera: CAM-GC2083** over OV5647. The OV5647's 1080p30 mode is a centre crop of a 1/4" sensor with
-  1.4 µm pixels ([libcamera](https://patchwork.libcamera.org/patch/4165/)). The GC2083 is native-1080p
+  1.4 µm pixels ([libcamera](https://patchwork.libcamera.org/patch/4165/); that page supports the crop
+  only, not the size or pitch: see STATUS 2026-12-05). The GC2083 is native-1080p
   1/3" with 2.7 µm pixels and 74 dB DR ([Milk-V](https://milkv.io/docs/duo/camera/gc2083)).
 - **Board: Duo 256M.** The cheapest board found that records good 1080p (ISP + H.264/H.265 encoder),
   with a 1.0 TOPS TPU included ([Milk-V](https://milkv.io/docs/duo/getting-started/duo256m)). Moving
