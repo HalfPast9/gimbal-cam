@@ -2,6 +2,19 @@
 
 Living log of where the project stands. Newest entry first. Update it at the end of every session.
 
+## 2026-12-05 — Note: an OV5647 citation doesn't support its claim
+
+Found by a citation check run from another project. No parts or decisions changed.
+
+### Not verified / open
+
+- `BOM.md` (Camera: CAM-GC2083 over OV5647) cites [libcamera patch 4165](https://patchwork.libcamera.org/patch/4165/)
+  for "a 1/4" sensor with 1.4 µm pixels". That page gives neither the sensor size nor the pixel size.
+  It does support the other half of the sentence: its 1080p30 mode is "Full resolution centre-cropped
+  down to 1080p" (crop 1928×1080 of 2592×1944). To do: find a source that states the size and pitch
+  (e.g. OmniVision's OV5647 product brief), or drop those two numbers. The GC2083 pick doesn't depend
+  on them.
+
 ## 2026-10-21 — Session 2: signed-in pricing, shipping, order checklist
 
 **Phase:** ordering. **Not ordered yet.** The cart holds only the Duo 256M (soldered header).
